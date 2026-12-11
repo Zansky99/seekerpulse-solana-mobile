@@ -1,0 +1,116 @@
+{
+  "pulse": [
+    {
+      "symbol": "SOL",
+      "price_usd": 57.5,
+      "change_24h_pct": -5.58278,
+      "sparkline_points": 168
+    },
+    {
+      "symbol": "JUP",
+      "price_usd": 0.189878,
+      "change_24h_pct": -7.73652,
+      "sparkline_points": 168
+    },
+    {
+      "symbol": "PYTH",
+      "price_usd": 0.04059718,
+      "change_24h_pct": -4.1063,
+      "sparkline_points": 168
+    },
+    {
+      "symbol": "RAY",
+      "price_usd": 1.15,
+      "change_24h_pct": -4.26827,
+      "sparkline_points": 168
+    },
+    {
+      "symbol": "BONK",
+      "price_usd": 1.86e-06,
+      "change_24h_pct": -2.0542,
+      "sparkline_points": 168
+    },
+    {
+      "symbol": "WIF",
+      "price_usd": 0.115379,
+      "change_24h_pct": -2.11071,
+      "sparkline_points": 168
+    }
+  ],
+  "trending_pools": [
+    {
+      "name": "TWO / SOL",
+      "liquidity_usd": "88493.9973",
+      "volume_24h_usd": "3117026.97107178",
+      "change_24h_pct": "41.128"
+    },
+    {
+      "name": "bob / SOL",
+      "liquidity_usd": "30230.5237",
+      "volume_24h_usd": "2401456.97070545",
+      "change_24h_pct": "656.756"
+    },
+    {
+      "name": "QEPE / WBTC",
+      "liquidity_usd": "45374.2031",
+      "volume_24h_usd": "2096241.96167372",
+      "change_24h_pct": "-67.761"
+    },
+    {
+      "name": "FUNNY / SOL",
+      "liquidity_usd": "41925.7353",
+      "volume_24h_usd": "80013.9246473053",
+      "change_24h_pct": "11.251"
+    },
+    {
+      "name": "ETCHY / SOL",
+      "liquidity_usd": "227264.0224",
+      "volume_24h_usd": "971572.1173366",
+      "change_24h_pct": "44.757"
+    }
+  ],
+  "token_check": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "price_usd": "0.000001863634361",
+    "gt_score": 58.879701298701306,
+    "holders": 1015527,
+    "top10_pct": "40.4103",
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "top_pool_liquidity_usd": "180442.3601"
+  },
+  "solana_rpc": {
+    "slot": 480094339,
+    "health": "ok"
+  },
+  "wallet": {
+    "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "total_value_usd": "1512274337.33559",
+    "total_holdings": 3153,
+    "top": [
+      {
+        "symbol": "SOL",
+        "value_usd": "520725722.525849"
+      },
+      {
+        "symbol": "USD1",
+        "value_usd": "500407421.8"
+      },
+      {
+        "symbol": "BNSOL",
+        "value_usd": "251916716.77718"
+      },
+      {
+        "symbol": "TRUMP",
+        "value_usd": "41934582.5955"
+      },
+      {
+        "symbol": "PUMP",
+        "value_usd": "30493810.113"
+      }
+    ],
+    "sol_balance_rpc": 9000003.432443311
+  }
+}
